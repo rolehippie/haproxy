@@ -1,5 +1,20 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/haproxy/compare/v5.0.0...v5.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([f5e05f6](https://github.com/rolehippie/haproxy/commit/f5e05f6eca2b7b66b6637d7718266a1594ff7d07))
+* automated release update [skip ci] ([2e1f3ea](https://github.com/rolehippie/haproxy/commit/2e1f3eaacd7128c58274473787f4547c13b2e0cf))
+* automated release update [skip ci] ([ab3c679](https://github.com/rolehippie/haproxy/commit/ab3c6796c173951fb6eb81eb5685a8de5e5e85e0))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#94](https://github.com/rolehippie/haproxy/issues/94)) ([9deb900](https://github.com/rolehippie/haproxy/commit/9deb9006d3ea8025f8d29f2aa4de7670ca24ea9c))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#93](https://github.com/rolehippie/haproxy/issues/93)) ([3967967](https://github.com/rolehippie/haproxy/commit/3967967a8d3b928c33d63e0cf4aed3fd7e50343f))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#90](https://github.com/rolehippie/haproxy/issues/90)) ([565737d](https://github.com/rolehippie/haproxy/commit/565737db92c7667120bc95bc9073c47502296db7))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#91](https://github.com/rolehippie/haproxy/issues/91)) ([19e2e09](https://github.com/rolehippie/haproxy/commit/19e2e094e0059aac2c64555997b507dd51b031d4))
+* **mise:** update dependency prek to v0.5.11 ([#89](https://github.com/rolehippie/haproxy/issues/89)) ([d60f0b6](https://github.com/rolehippie/haproxy/commit/d60f0b6e626a311df352b55185dc5df7a9e3c102))
+* **mise:** update dependency prek to v0.5.12 ([#92](https://github.com/rolehippie/haproxy/issues/92)) ([dbd5fcb](https://github.com/rolehippie/haproxy/commit/dbd5fcb68d832e599fbbbb84bca59cb14416da5a))
+
 ## [5.0.0](https://github.com/rolehippie/haproxy/compare/v4.5.0...v5.0.0) (2026-11-09)
 
 ### Dependencies
